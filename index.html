@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CARNIELI APOIO A AGRICULTURA LTDA</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+    --cor-fundo-site: #f4efe4;
+    --cor-fundo-escuro: #4d5c4f;
+    --cor-fundo-claro: #ffffff;
+    --cor-destaque: #889980;
+    --cor-texto-principal: #273227;
+    --cor-texto-suave: #5b665b;
+    --cor-botao: #4f5a4b;
+    --cor-botao-claro: #f6f1e8;
+    --cor-borda-card: #d4cbb6;
+    --sombra-card: 0 18px 40px rgba(0, 0, 0, 0.12);
+    --raio-grande: 32px;
+    --raio-medio: 22px;
+    --duracao-transicao: 0.35s;
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    background:#2f3137;
+    font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    color: var(--cor-texto-principal);
+    display: flex;
+    justify-content: center;
+    padding: 32px 16px;
+}
+.site-wrapper {
+    max-width: 1180px;
+    width: 100%;
+    background: var(--cor-fundo-site);
+    border-radius: 26px;
+    box-shadow: 0 22px 70px rgba(0, 0, 0, 0.45);
+    overflow: hidden;
+}
+.site-inner {
+    padding: 18px 32px 40px 32px;
+}
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6px 8px 18px 8px;
+}
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo-marca {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #f9f5ed 0, #f0e3ce 40%, #d9c9a2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Playfair Display", serif;
+    font-size: 20px;
+    color: var(--cor-texto-principal);
+}
+.logo-texto {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+.logo-texto span:first-child {
+    font-family: "Playfair Display", serif;
+    font-size: 18px;
+    letter-spacing: 0.04em;
+}
+.logo-texto span:last-child {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--cor-texto-suave);
+}
+nav {
+    display: flex;
+    gap: 6px;
+    background: rgba(255, 255, 255, 0.85);
+    padding: 3px 6px;
+    border-radius: 999px;
+    backdrop-filter: blur(12px);
+}
+nav a {
+    padding: 6px 14px;
+    font-size: 12px;
+    border-radius: 999px;
+    text-decoration: none;
+    color: var(--cor-texto-suave);
+    transition: background var(--duracao-transicao), color var(--duracao-transicao), transform var(--duracao-transicao);
+}
+nav a:hover {
+    background: var(--cor-botao-claro);
+    color: var(--cor-texto-principal);
+    transform: translateY(-1px);
+}
+.nav-cta {
+    margin-left: 6px;
+    padding: 7px 18px;
+    border-radius: 999px;
+    background: var(--cor-botao);
+    color: #fff;
+    font-size: 12px;
+    border: none;
+    cursor: pointer;
+    transition: background var(--duracao-transicao), transform var(--duracao-transicao), box-shadow var(--duracao-transicao);
+}
+.nav-cta:hover {
+    background: #3e4940;
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+}
+.hero {
+    border-radius: var(--raio-grande);
+    overflow: hidden;
+    position: relative;
+    margin-bottom: 40px;
+}
+.hero-imagem {
+    position: relative;
+    width: 100%;
+    height: 360px;
+    background-image: linear-gradient(to top, rgba(25, 32, 23, 0.86), rgba(25, 32, 23, 0.15)), url("https://images.pexels.com/photos/587741/pexels-photo-587741.jpeg");
+    background-size: cover;
+    background-position: center;
+}
+.hero-conteudo {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px 52px;
+    color: #fff;
+}
+.hero-titulo-principal {
+    font-family: "Playfair Display", serif;
+    font-size: 48px;
+    line-height: 1.06;
+    letter-spacing: 0.05em;
+}
+.hero-titulo-principal span {
+    font-size: 64px;
+    letter-spacing: 0.08em;
+}
+.hero-subtitulo {
+    margin-top: 14px;
+    max-width: 540px;
+    font-size: 16px;
+    font-weight: 300;
+}
+.hero-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 18px;
+}
+.hero-chip {
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    background: rgba(244, 239, 227, 0.16);
+    border: 1px solid rgba(244, 239, 227, 0.4);
+}
+.hero-rodape {
+    position: absolute;
+    bottom: 20px;
+    left: 52px;
+    right: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.hero-frase {
+    font-size: 13px;
+    max-width: 360px;
+    opacity: 0.95;
+}
+.hero-botao {
+    padding: 10px 32px;
+    border-radius: 999px;
+    background: #f4efe4;
+    color: var(--cor-texto-principal);
+    font-size: 13px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+    transition: background var(--duracao-transicao), transform var(--duracao-transicao), box-shadow var(--duracao-transicao);
+}
+.hero-botao:hover {
+    background: #fffaf0;
+    transform: translateY(-1px);
+    box-shadow: 0 16px 38px rgba(0, 0, 0, 0.3);
+}
+.section {
+    margin-bottom: 40px;
+}
+.section-cabecalho {
+    text-align: center;
+    margin-bottom: 24px;
+}
+.section-eyebrow {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.22em;
+    color: var(--cor-texto-suave);
+    margin-bottom: 6px;
+}
+.section-titulo {
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+    line-height: 1.3;
+}
+.section-subtitulo {
+    margin-top: 10px;
+    font-size: 14px;
+    max-width: 540px;
+    margin-left: auto;
+    margin-right: auto;
+    color: var(--cor-texto-suave);
+}
+.sobre-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    gap: 18px;
+}
+.sobre-texto-card {
+    background: var(--cor-fundo-escuro);
+    border-radius: var(--raio-medio);
+    padding: 22px 24px 20px 24px;
+    color: #f5f2ea;
+    box-shadow: var(--sombra-card);
+}
+.sobre-texto-card h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+.sobre-texto-card p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+.sobre-texto-card p:last-child {
+    margin-bottom: 0;
+}
+.sobre-ilustracao {
+    background: linear-gradient(135deg, #f6f0e2, #e4dcc7);
+    border-radius: var(--raio-medio);
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.sobre-ilustracao-topo {
+    font-size: 13px;
+    color: var(--cor-texto-suave);
+}
+.sobre-ilustracao-foto {
+    margin-top: 14px;
+    border-radius: 20px;
+    overflow: hidden;
+    height: 170px;
+    background-image: url("https://images.pexels.com/photos/1268101/pexels-photo-1268101.jpeg");
+    background-size: cover;
+    background-position: center;
+}
+.sobre-ilustracao-legenda {
+    margin-top: 12px;
+    font-size: 12px;
+    color: var(--cor-texto-suave);
+}
+.servicos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+.servico-card {
+    background: var(--cor-fundo-claro);
+    border-radius: 24px;
+    padding: 18px 18px 20px 18px;
+    box-shadow: var(--sombra-card);
+    border: 1px solid rgba(184, 173, 150, 0.6);
+    display: flex;
+    flex-direction: column;
+}
+.servico-chip {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    color: var(--cor-texto-suave);
+    margin-bottom: 10px;
+}
+.servico-titulo {
+    font-family: "Playfair Display", serif;
+    font-size: 18px;
+    margin-bottom: 6px;
+}
+.servico-texto {
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--cor-texto-suave);
+}
+.servico-rodape {
+    margin-top: 12px;
+    font-size: 12px;
+    color: var(--cor-texto-principal);
+    opacity: 0.9;
+}
+.vantagens-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+.vantagem-card {
+    background: #f7f1e6;
+    border-radius: 24px;
+    padding: 18px 18px 20px 18px;
+    border: 1px solid var(--cor-borda-card);
+}
+.vantagem-titulo {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+.vantagem-texto {
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--cor-texto-suave);
+}
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+.etapa-card {
+    background: var(--cor-fundo-claro);
+    border-radius: 24px;
+    padding: 20px 18px;
+    border: 1px solid var(--cor-borda-card);
+    position: relative;
+}
+.etapa-numero {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--cor-fundo-escuro);
+    color: #fff;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+.etapa-titulo {
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+.etapa-texto {
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--cor-texto-suave);
+}
+.etapa-seta {
+    position: absolute;
+    right: -10px;
+    top: 36%;
+    width: 20px;
+    height: 20px;
+    border-radius: 999px;
+    background: #f0e5cf;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    color: var(--cor-texto-suave);
+}
+.etapa-card:last-child .etapa-seta {
+    display: none;
+}
+.chamada-contato {
+    background: var(--cor-fundo-escuro);
+    border-radius: var(--raio-grande);
+    padding: 26px 30px 24px 30px;
+    color: #f6f2ea;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: var(--sombra-card);
+}
+.chamada-textos {
+    max-width: 520px;
+}
+.chamada-titulo {
+    font-family: "Playfair Display", serif;
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+.chamada-subtitulo {
+    font-size: 14px;
+    line-height: 1.7;
+}
+.chamada-destaques {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+}
+.chamada-tag {
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 11px;
+    background: rgba(244, 239, 227, 0.13);
+    border: 1px solid rgba(244, 239, 227, 0.3);
+}
+.chamada-botao {
+    padding: 11px 24px;
+    border-radius: 999px;
+    border: none;
+    background: #f7f0e2;
+    font-size: 13px;
+    color: var(--cor-texto-principal);
+    font-weight: 500;
+    cursor: pointer;
+    transition: background var(--duracao-transicao), transform var(--duracao-transicao), box-shadow var(--duracao-transicao);
+}
+.chamada-botao:hover {
+    background: #fffaf0;
+    transform: translateY(-1px);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+}
+.contato-section {
+    margin-top: 38px;
+}
+.contato-card {
+    background: #f8f2e8;
+    border-radius: var(--raio-medio);
+    padding: 22px 22px 18px 22px;
+    border: 1px solid var(--cor-borda-card);
+}
+.contato-frases {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    margin-top: 14px;
+    margin-bottom: 16px;
+}
+.contato-frase {
+    font-size: 12px;
+    color: var(--cor-texto-suave);
+}
+.contato-acoes {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+.contato-botao {
+    padding: 10px 22px;
+    border-radius: 999px;
+    border: none;
+    background: var(--cor-botao);
+    color: #fff;
+    font-size: 13px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background var(--duracao-transicao), transform var(--duracao-transicao), box-shadow var(--duracao-transicao);
+}
+.contato-botao:hover {
+    background: #3e4940;
+    transform: translateY(-1px);
+    box-shadow: 0 9px 22px rgba(0, 0, 0, 0.32);
+}
+.contato-detalhes {
+    font-size: 13px;
+    color: var(--cor-texto-suave);
+}
+.contato-detalhes span {
+    display: block;
+}
+.contato-link-email {
+    margin-top: 6px;
+}
+.contato-link-email a {
+    text-decoration: none;
+    color: var(--cor-texto-principal);
+    font-weight: 500;
+}
+.contato-link-email a:hover {
+    text-decoration: underline;
+}
+footer {
+    margin-top: 26px;
+    padding-top: 10px;
+    font-size: 11px;
+    color: var(--cor-texto-suave);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid rgba(169, 156, 131, 0.5);
+}
+.footer-local {
+    max-width: 360px;
+}
+.footer-local strong {
+    font-weight: 600;
+}
+.footer-mini-nav {
+    display: flex;
+    gap: 12px;
+}
+.footer-mini-nav span {
+    opacity: 0.9;
+}
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 18, 14, 0.55);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 30;
+}
+.modal {
+    background: #f6f0e4;
+    border-radius: 26px;
+    max-width: 480px;
+    width: 100%;
+    padding: 24px 26px 22px 26px;
+    box-shadow: 0 28px 60px rgba(0, 0, 0, 0.55);
+}
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+.modal-titulo {
+    font-family: "Playfair Display", serif;
+    font-size: 22px;
+}
+.modal-fechar {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: none;
+    background: #ece1d0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background var(--duracao-transicao), transform var(--duracao-transicao);
+}
+.modal-fechar:hover {
+    background: #e0d2bc;
+    transform: translateY(-1px);
+}
+.modal-intro {
+    font-size: 13px;
+    color: var(--cor-texto-suave);
+    margin-bottom: 16px;
+}
+.modal-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+.modal-badge {
+    padding: 3px 10px;
+    font-size: 11px;
+    border-radius: 999px;
+    border: 1px dashed rgba(122, 112, 92, 0.7);
+    color: var(--cor-texto-suave);
+}
+.form-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+}
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.campo label {
+    font-size: 12px;
+    color: var(--cor-texto-principal);
+    font-weight: 500;
+}
+.campo input,
+.campo textarea,
+.campo select {
+    border-radius: 14px;
+    border: 1px solid #d4c7b1;
+    padding: 10px 11px;
+    font-size: 13px;
+    font-family: inherit;
+    background: #fdf8ef;
+    outline: none;
+    transition: border var(--duracao-transicao), box-shadow var(--duracao-transicao), background var(--duracao-transicao);
+}
+.campo input:focus,
+.campo textarea:focus,
+.campo select:focus {
+    border-color: #9a8b6d;
+    box-shadow: 0 0 0 1px rgba(154, 139, 109, 0.4);
+    background: #fffdf6;
+}
+.campo textarea {
+    min-height: 88px;
+    resize: vertical;
+}
+.modal-footer {
+    margin-top: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+.modal-hint {
+    font-size: 11px;
+    color: var(--cor-texto-suave);
+    max-width: 260px;
+}
+.modal-botao {
+    padding: 10px 22px;
+    border-radius: 999px;
+    border: none;
+    background: var(--cor-botao);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background var(--duracao-transicao), transform var(--duracao-transicao), box-shadow var(--duracao-transicao);
+}
+.modal-botao:hover {
+    background: #3f4a40;
+    transform: translateY(-1px);
+    box-shadow: 0 11px 24px rgba(0, 0, 0, 0.35);
+}
+.modal-sucesso {
+    text-align: center;
+}
+.modal-sucesso-icone {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin: 0 auto 12px auto;
+    background: #e4f2df;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    color: #3d6a39;
+}
+.modal-sucesso-titulo {
+    font-family: "Playfair Display", serif;
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+.modal-sucesso-texto {
+    font-size: 13px;
+    color: var(--cor-texto-suave);
+    margin-bottom: 14px;
+}
+.modal-sucesso-botao {
+    padding: 9px 22px;
+    border-radius: 999px;
+    border: none;
+    background: #f6f0e4;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background var(--duracao-transicao), transform var(--duracao-transicao), box-shadow var(--duracao-transicao);
+}
+.modal-sucesso-botao:hover {
+    background: #fffaf0;
+    transform: translateY(-1px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.23);
+}
+@media (max-width: 980px) {
+    .hero-conteudo {
+        padding: 32px 24px;
+    }
+    .hero-rodape {
+        left: 24px;
+        right: 24px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    .hero-imagem {
+        height: 340px;
+    }
+    .sobre-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .servicos-grid,
+    .vantagens-grid,
+    .process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .chamada-contato {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+}
+@media (max-width: 720px) {
+    .site-inner {
+        padding: 16px 18px 28px 18px;
+    }
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    nav {
+        width: 100%;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+    .hero-titulo-principal {
+        font-size: 36px;
+    }
+    .hero-titulo-principal span {
+        font-size: 46px;
+    }
+    .hero-imagem {
+        height: 320px;
+    }
+    .servicos-grid,
+    .vantagens-grid,
+    .process-grid,
+    .contato-frases {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .contato-acoes {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
+</style>
+</head>
+<body>
+<div class="site-wrapper">
+<div class="site-inner">
+<header>
+<div class="logo-area">
+<div class="logo-marca">C</div>
+<div class="logo-texto">
+<span>Carnieli Editorial Rural</span>
+<span>Conteúdo para o campo brasileiro</span>
+</div>
+</div>
+<nav>
+<a href="#inicio">Início</a>
+<a href="#sobre">Nossa história</a>
+<a href="#servicos">Soluções editoriais</a>
+<a href="#vantagens">Por que nos escolher</a>
+<a href="#processo">Como trabalhamos</a>
+<button type="button" class="nav-cta" data-open-modal="contato">Solicitar proposta</button>
+</nav>
+</header>
+<main>
+<section id="inicio" class="hero">
+<div class="hero-imagem">
+<div class="hero-conteudo">
+<div class="hero-chips">
+<div class="hero-chip">Editora especializada em agricultura</div>
+<div class="hero-chip">Revistas, livros e plataformas digitais</div>
+<div class="hero-chip">Conteúdo para quem vive da terra</div>
+</div>
+<h1 class="hero-titulo-principal">
+Carnieli
+<span>Editorial</span>
+</h1>
+<p class="hero-subtitulo">
+Na CARNIELI APOIO A AGRICULTURA LTDA transformamos a realidade do campo em histórias, análises e guias práticos. Publicamos revistas, livros, anuários e conteúdos digitais que aproximam produtores, cooperativas e empresas de conhecimento confiável.
+</p>
+<div class="hero-rodape">
+<p class="hero-frase">
+Da Rua das Carmélias, em Juranda, para todo o Brasil: informação cuidadosa, escrita em linguagem simples, pensada para quem planta, colhe e toma decisões todos os dias.
+</p>
+<button type="button" class="hero-botao" data-open-modal="contato">
+Reservar pauta com a equipe editorial
+</button>
+</div>
+</div>
+</div>
+</section>
+<section id="sobre" class="section">
+<div class="section-cabecalho">
+<div class="section-eyebrow">Quem cultiva conhecimento por trás das páginas</div>
+<h2 class="section-titulo">Mais do que uma editora, uma parceira do agronegócio sustentável</h2>
+<p class="section-subtitulo">
+A CARNIELI APOIO A AGRICULTURA LTDA nasceu em Juranda com o propósito de registrar a inteligência do campo e colocá-la a serviço de famílias, cooperativas e empresas que vivem da produção rural.
+</p>
+</div>
+<div class="sobre-grid">
+<div class="sobre-texto-card">
+<h3>Da lavoura para as páginas e das páginas de volta à lavoura</h3>
+<p>
+Desde os primeiros cadernos impressos para associações locais, nossa equipe entendeu que publicar é muito mais do que imprimir textos. É ouvir o produtor na porteira, traduzir a linguagem técnica e devolver soluções práticas em forma de revistas, livros e relatórios.
+</p>
+<p>
+Com o tempo, ampliamos o portfólio para periódicos especializados, anuários setoriais e plataformas digitais que reúnem dados de mercado, boas práticas e histórias inspiradoras de pequenos e grandes produtores.
+</p>
+<p>
+Hoje, nossas publicações circulam em feiras agropecuárias, cooperativas, instituições de ensino e programas de extensão rural, sempre com olhar atento às realidades do interior do Paraná e do restante do país.
+</p>
+<p>
+Cada edição é planejada ao lado de agrônomos, pesquisadores, consultores e lideranças rurais, garantindo equilíbrio entre rigor técnico e uma leitura leve, que cabe na rotina de quem precisa decidir rápido.
+</p>
+<p>
+Nosso compromisso é manter o conhecimento acessível, organizado e atualizado, para que cada escolha no campo seja feita com base em informação sólida e confiável.
+</p>
+</div>
+<div class="sobre-ilustracao">
+<div class="sobre-ilustracao-topo">
+Na fachada simples da Rua das Carmélias 684, em Juranda, organizamos um fluxo constante de pautas, entrevistas, dados e fotografias que se transformam em coleções inteiras dedicadas ao agro.
+</div>
+<div class="sobre-ilustracao-foto"></div>
+<div class="sobre-ilustracao-legenda">
+Reuniões editoriais, visitas a propriedades rurais e imersões em cooperativas fazem parte do nosso cotidiano. É esse contato direto com o campo que orienta a pauta de cada número publicado.
+</div>
+</div>
+</div>
+</section>
+<section id="servicos" class="section">
+<div class="section-cabecalho">
+<div class="section-eyebrow">Soluções editoriais que acompanham o ciclo produtivo</div>
+<h2 class="section-titulo">Publicações feitas sob medida para o agronegócio brasileiro</h2>
+<p class="section-subtitulo">
+Atuamos em toda a cadeia de produção de conteúdo: do planejamento editorial ao projeto gráfico, da apuração em campo à distribuição em canais impressos e digitais.
+</p>
+</div>
+<div class="servicos-grid">
+<div class="servico-card">
+<div class="servico-chip">Revistas e periódicos setoriais</div>
+<h3 class="servico-titulo">Revistas técnicas para cooperativas e associações rurais</h3>
+<p class="servico-texto">
+Desenvolvemos revistas e informativos periódicos voltados a cooperativas, associações e entidades do agro. A pauta é construída ao lado da equipe técnica da instituição, garantindo a presença de resultados de pesquisa, experiências de campo e histórias de produtores.
+</p>
+<p class="servico-texto">
+Cuidamos da reportagem, edição de texto, fotografia e diagramação, mantendo a identidade visual da organização. Cada edição é pensada para ser um instrumento de relacionamento com cooperados e parceiros.
+</p>
+<p class="servico-rodape">
+Ideal para quem precisa manter comunicação contínua com o produtor, reforçar posicionamento institucional e documentar conquistas sazonais.
+</p>
+</div>
+<div class="servico-card">
+<div class="servico-chip">Livros e coleções especiais</div>
+<h3 class="servico-titulo">Livros que registram a memória do campo e orientam o futuro</h3>
+<p class="servico-texto">
+Produzimos livros técnicos, coletâneas de artigos, biografias de lideranças rurais e obras comemorativas de cooperativas ou empresas. Nosso time acompanha todo o processo, da estruturação dos capítulos à preparação de originais.
+</p>
+<p class="servico-texto">
+Os conteúdos podem reunir casos de sucesso, protocolos internos, histórias de famílias e dados que não podem se perder em relatórios isolados. Tudo se transforma em um registro permanente da trajetória da organização.
+</p>
+<p class="servico-rodape">
+O resultado é um material de referência para treinamentos, relacionamento institucional e preservação de memória.
+</p>
+</div>
+<div class="servico-card">
+<div class="servico-chip">Plataformas digitais e diretórios</div>
+<h3 class="servico-titulo">Portais e guias digitais para quem precisa decidir rápido</h3>
+<p class="servico-texto">
+Além da impressão, construímos diretórios digitais, hotsites de campanhas e portais de conteúdo orientados ao agronegócio. Organizamos calendários de safras, mapas de serviços, dados de mercado e recomendações técnicas em interfaces claras.
+</p>
+<p class="servico-texto">
+Cada plataforma é atualizada de forma planejada, com pautas mensais ou sazonais e integração com newsletters e redes sociais da instituição parceira.
+</p>
+<p class="servico-rodape">
+Dessa forma, o produtor encontra, em poucos cliques, as informações necessárias para o dia a dia, sem abrir mão da profundidade editorial.
+</p>
+</div>
+</div>
+</section>
+<section id="vantagens" class="section">
+<div class="section-cabecalho">
+<div class="section-eyebrow">Motivos para confiar sua história a nós</div>
+<h2 class="section-titulo">Por que a Carnieli é o selo editorial ideal para o seu projeto</h2>
+<p class="section-subtitulo">
+Nossa experiência une conhecimento rural, rotina de redação e atenção às novas formas de consumo de informação, do impresso ao digital.
+</p>
+</div>
+<div class="vantagens-grid">
+<div class="vantagem-card">
+<h3 class="vantagem-titulo">Olhar de dentro do campo</h3>
+<p class="vantagem-texto">
+Nossa base em Juranda nos mantém próximos de produtores, cooperativas e empresas do interior. Antes de qualquer texto ser escrito, ouvimos quem vive a realidade do campo, entendemos os desafios locais e ajustamos a linguagem para que cada página faça sentido na lida diária.
+</p>
+</div>
+<div class="vantagem-card">
+<h3 class="vantagem-titulo">Rigor editorial com linguagem acessível</h3>
+<p class="vantagem-texto">
+Trabalhamos com agrônomos, jornalistas, designers e revisores que dominam tanto o vocabulário técnico quanto a clareza necessária para chegar a públicos diversos. Assim, garantimos que pesquisas, números e normas sejam apresentados de forma confiável, mas sempre compreensível.
+</p>
+</div>
+<div class="vantagem-card">
+<h3 class="vantagem-titulo">Projetos integrados entre impresso e digital</h3>
+<p class="vantagem-texto">
+Planejamos revistas, livros, relatórios e plataformas online como parte de uma mesma estratégia. Isso permite reaproveitar conteúdos, criar coleções coerentes ao longo dos anos e fortalecer a presença da sua marca em feiras, eventos e canais digitais de relacionamento.
+</p>
+</div>
+</div>
+</section>
+<section id="processo" class="section">
+<div class="section-cabecalho">
+<div class="section-eyebrow">Do primeiro rascunho ao exemplar em mãos</div>
+<h2 class="section-titulo">Como conduzimos o ciclo de um projeto editorial</h2>
+<p class="section-subtitulo">
+Nosso processo foi desenhado para respeitar a rotina do campo e, ao mesmo tempo, manter prazos e qualidade editorial em alto nível.
+</p>
+</div>
+<div class="process-grid">
+<div class="etapa-card">
+<div class="etapa-numero">1</div>
+<div class="etapa-titulo">Mapeamos objetivos, público e canais</div>
+<p class="etapa-texto">
+Começamos com uma conversa detalhada para entender a realidade da sua instituição, as necessidades de comunicação e os tipos de leitores que precisam ser alcançados. Juntos definimos formato, periodicidade, tiragem e canais de distribuição.
+</p>
+<p class="etapa-texto">
+A partir daí criamos um plano editorial com temas prioritários, seções fixas, calendário de edições e indicadores de desempenho que serão acompanhados ao longo do projeto.
+</p>
+<div class="etapa-seta">⟶</div>
+</div>
+<div class="etapa-card">
+<div class="etapa-numero">2</div>
+<div class="etapa-titulo">Produzimos, editamos e desenhamos o conteúdo</div>
+<p class="etapa-texto">
+Entramos em campo para entrevistas, visitas técnicas e registro fotográfico. Produzimos textos, organizamos dados, editamos gráficos e estruturamos materiais enviados por equipes internas ou parceiros técnicos.
+</p>
+<p class="etapa-texto">
+O projeto gráfico é desenvolvido em paralelo, com opções de capa, estudo de tipografias e definição de elementos visuais que dialogam com a identidade da sua marca e com o universo visual do agro.
+</p>
+<div class="etapa-seta">⟶</div>
+</div>
+<div class="etapa-card">
+<div class="etapa-numero">3</div>
+<div class="etapa-titulo">Revisamos, aprovamos e acompanhamos a circulação</div>
+<p class="etapa-texto">
+Antes de enviar o arquivo final à gráfica ou publicar online, realizamos rodadas de revisão ortográfica, técnica e jurídica, sempre em diálogo com a sua equipe. Ajustes finos são feitos até que o material esteja pronto para aprovação.
+</p>
+<p class="etapa-texto">
+Depois da publicação, acompanhamos a recepção das edições, coletamos feedbacks e sugerimos melhorias para os próximos ciclos, mantendo a coleção viva e em evolução.
+</p>
+</div>
+</div>
+</section>
+<section class="section contato-section" id="contato">
+<div class="section-cabecalho">
+<div class="section-eyebrow">Vamos tirar seu projeto do papel</div>
+<h2 class="section-titulo">Fale com a Carnieli e comece a desenhar sua próxima publicação</h2>
+<p class="section-subtitulo">
+Conte para nós que tipo de conteúdo você imagina e qual público deseja alcançar. A partir disso, criaremos um plano editorial adaptado à sua realidade e ao seu orçamento.
+</p>
+</div>
+<div class="contato-card">
+<div class="contato-frases">
+<p class="contato-frase">
+Descreva o cenário da sua cooperativa, empresa ou organização e como a comunicação pode apoiar seu dia a dia.
+</p>
+<p class="contato-frase">
+Compartilhe quais formatos fazem mais sentido para seus leitores: revistas, livros, relatórios anuais, guias de serviços ou portais digitais.
+</p>
+<p class="contato-frase">
+Envie referências de materiais que admira e expectativas de periodicidade, volume de conteúdo e datas importantes do seu calendário.
+</p>
+</div>
+<div class="contato-acoes">
+<button type="button" class="contato-botao" data-open-modal="contato">
+Abrir formulário de conversa editorial
+</button>
+<div class="contato-detalhes">
+<span>Atendemos a partir de Juranda, conectando o interior do Paraná às diferentes regiões produtoras do país.</span>
+<span class="contato-link-email">
+Escreva diretamente para
+<a href="mailto:main@carnieliapoioaagricultura.pro">main@carnieliapoioaagricultura.pro</a>
+</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="footer-local">
+<strong>CARNIELI APOIO A AGRICULTURA LTDA</strong>
+<br>
+Rua das Carmélias 684, Fundos, CEP 87355-000, Juranda (Centro), Paraná, Brasil
+</div>
+<div class="footer-mini-nav">
+<span>main@carnieliapoioaagricultura.pro</span>
+<span>Conteúdo editorial para o agro brasileiro</span>
+</div>
+</footer>
+</div>
+</div>
+<div class="modal-overlay" id="formModal">
+<div class="modal">
+<div class="modal-header">
+<h3 class="modal-titulo">Conversar sobre um projeto editorial</h3>
+<button type="button" class="modal-fechar" data-close-modal="formModal">×</button>
+</div>
+<p class="modal-intro">
+Preencha os campos abaixo contando um pouco sobre sua instituição, o público que deseja alcançar e o tipo de publicação que imagina. Usaremos essas informações para preparar uma proposta alinhada à sua realidade.
+</p>
+<div class="modal-badges">
+<div class="modal-badge">Nenhum telefone é necessário para contato inicial</div>
+<div class="modal-badge">Retorno sempre por e-mail</div>
+<div class="modal-badge">Projetos customizados para o agronegócio</div>
+</div>
+<form id="contatoForm">
+<div class="form-grid">
+<div class="campo">
+<label for="nome">Nome completo</label>
+<input id="nome" name="nome" type="text" required placeholder="Como devemos te chamar nas mensagens?">
+</div>
+<div class="campo">
+<label for="email">E-mail de contato</label>
+<input id="email" name="email" type="email" required placeholder="Informe um e-mail que você acompanha diariamente">
+</div>
+<div class="campo">
+<label for="tipo">Tipo de conteúdo desejado</label>
+<select id="tipo" name="tipo" required>
+<option value="">Selecione uma opção</option>
+<option value="revista">Revista ou periódico para cooperativa ou associação</option>
+<option value="livro">Livro técnico, institucional ou comemorativo</option>
+<option value="diretorio">Diretório, guia ou portal digital especializado</option>
+<option value="outro">Outro formato editorial</option>
+</select>
+</div>
+<div class="campo">
+<label for="mensagem">Conte um pouco sobre o projeto</label>
+<textarea id="mensagem" name="mensagem" required placeholder="Descreva o contexto da sua instituição, o público leitor, objetivos da publicação e qualquer informação que nos ajude a entender sua ideia."></textarea>
+</div>
+</div>
+<div class="modal-footer">
+<p class="modal-hint">
+Ao enviar este formulário, você declara que está de acordo em ser contatado(a) pela equipe da Carnieli apenas por e-mail, com propostas e dúvidas sobre o projeto editorial descrito.
+</p>
+<button type="submit" class="modal-botao">Enviar mensagem para a equipe editorial</button>
+</div>
+</form>
+</div>
+</div>
+<div class="modal-overlay" id="successModal">
+<div class="modal modal-sucesso">
+<div class="modal-sucesso-icone">✓</div>
+<h3 class="modal-sucesso-titulo">Mensagem recebida com cuidado</h3>
+<p class="modal-sucesso-texto">
+Obrigado por compartilhar seu projeto com a CARNIELI APOIO A AGRICULTURA LTDA. Nossa equipe editorial vai ler cada detalhe enviado e responder para o e-mail informado com sugestões de formato, cronograma e próximos passos.
+</p>
+<p class="modal-sucesso-texto">
+Enquanto isso, sinta-se à vontade para organizar materiais de referência, relatórios e exemplos que possam enriquecer nossa conversa inicial.
+</p>
+<button type="button" class="modal-sucesso-botao" data-close-modal="successModal">
+Fechar e voltar ao site
+</button>
+</div>
+</div>
+<script>
+var openButtons = document.querySelectorAll("[data-open-modal]");
+var formModal = document.getElementById("formModal");
+var successModal = document.getElementById("successModal");
+var closeButtons = document.querySelectorAll("[data-close-modal]");
+function abrirModal(modal) {
+    if (modal === "contato") {
+        formModal.style.display = "flex";
+    }
+}
+function fecharModal(id) {
+    if (id === "formModal") {
+        formModal.style.display = "none";
+    }
+    if (id === "successModal") {
+        successModal.style.display = "none";
+    }
+}
+openButtons.forEach(function (botao) {
+    botao.addEventListener("click", function () {
+        var destino = botao.getAttribute("data-open-modal");
+        abrirModal(destino);
+    });
+});
+closeButtons.forEach(function (botao) {
+    botao.addEventListener("click", function () {
+        var destino = botao.getAttribute("data-close-modal");
+        fecharModal(destino);
+    });
+});
+formModal.addEventListener("click", function (evento) {
+    if (evento.target === formModal) {
+        fecharModal("formModal");
+    }
+});
+successModal.addEventListener("click", function (evento) {
+    if (evento.target === successModal) {
+        fecharModal("successModal");
+    }
+});
+var formulario = document.getElementById("contatoForm");
+formulario.addEventListener("submit", function (evento) {
+    evento.preventDefault();
+    fecharModal("formModal");
+    successModal.style.display = "flex";
+    formulario.reset();
+});
+var linksNavegacao = document.querySelectorAll("nav a[href^='#']");
+linksNavegacao.forEach(function (link) {
+    link.addEventListener("click", function (evento) {
+        evento.preventDefault();
+        var alvo = document.querySelector(link.getAttribute("href"));
+        if (alvo) {
+            alvo.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+    });
+});
+</script>
+</body>
+</html>
